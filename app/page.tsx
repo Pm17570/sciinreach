@@ -1,8 +1,6 @@
 "use client";
 
-import Image from "next/image";
 import Nav from "../component/navbar";
-import { useState } from "react";
 
 export default function Home() {
   return (
